@@ -1,0 +1,9 @@
+{
+ "versione": "1.0.0",
+ "data": "22/12/2026",
+ "novita": [
+  "Prima versione"
+ ],
+ "pacchetto": "https://raw.githubusercontent.com/walterCeravolo/deposito-telematico/main/Deposito_telematico.zip",
+ "sha256": "11f13799a32fe94501ae21441016edddf040a26cf08bd5e67fd53176a3a9c327"
+}
