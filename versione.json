@@ -1,9 +1,16 @@
 {
- "versione": "1.0.0",
- "data": "22/12/2026",
+ "versione": "1.1.0",
+ "data": "23/12/2026",
  "novita": [
-  "Prima versione"
+  "Depositi divisi in più invii: buste uguali a quelle di SLpct",
+  "Firma remota con qualunque gestore: i file firmati vengono riconosciuti da soli",
+  "Firma remota Namirial dal programma e chiavette a curva ellittica",
+  "Firma di alcuni file soltanto, di altri allegati, o in un secondo momento con un file ZIP",
+  "Avviso se l'atto è una scansione; controlli in più per UNEP e minorenni",
+  "Scelta del programma di posta, proxy con password, caratteri più grandi",
+  "Più allegati insieme, descrizioni, impronta dei file, INAD nella relata",
+  "Avviso quando il Ministero cambia uffici o schemi"
  ],
  "pacchetto": "https://raw.githubusercontent.com/walterCeravolo/deposito-telematico/main/Deposito_telematico.zip",
- "sha256": "11f13799a32fe94501ae21441016edddf040a26cf08bd5e67fd53176a3a9c327"
+ "sha256": "4b85d765c575238c08e0180f9578032605396d0a78d0dcd8681fb04c3e1830a2"
 }

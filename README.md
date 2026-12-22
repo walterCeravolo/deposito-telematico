@@ -3,6 +3,8 @@
 Programma per preparare le buste del Processo Civile Telematico, su Windows e Mac.
 Legge l'atto, prepara i dati, fa firmare e crea la busta. Non spedisce mai da solo.
 
+Si firma con la chiavetta o la smart card, con la firma remota di qualunque gestore o con un altro programma di firma.
+
 ## Scaricare
 
 [Scarica Deposito_telematico.zip](https://github.com/walterCeravolo/deposito-telematico/raw/main/Deposito_telematico.zip)
