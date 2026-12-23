@@ -1,12 +1,9 @@
 {
- "versione": "1.3.1",
+ "versione": "1.3.2",
  "data": "23/12/2026",
  "novita": [
-  "Provato su Mac veri, con chip Apple e Intel",
-  "Mac: pulsanti e scritte più chiari, Cmd+Q chiede di salvare la bozza, permesso per Mail spiegato",
-  "Schermi piccoli: l'elenco degli allegati resta visibile",
-  "Guida al primo avvio su Mac corretta"
+  "Impostazioni > Guida: «Rivedi tutorial»"
  ],
  "pacchetto": "https://raw.githubusercontent.com/walterCeravolo/deposito-telematico/main/SFW.zip",
- "sha256": "38388b45ae2c6d214ff27033e3ca31f234a8ed13053e02b77000efaef25e533b"
+ "sha256": "5bbcd532df47ee8c9cd1ee52cfeefa765f05366b567185b0ac750168bef8827b"
 }
