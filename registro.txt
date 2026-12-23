@@ -1,0 +1,118 @@
+== il Mac
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+arm64
+assessments enabled
+== Python gia' presenti
+/Library/Frameworks/Python.framework/Versions/3.11
+/Library/Frameworks/Python.framework/Versions/3.12
+/Library/Frameworks/Python.framework/Versions/3.13
+/Library/Frameworks/Python.framework/Versions/3.14
+/Library/Frameworks/Python.framework/Versions/3.15
+/Library/Frameworks/Python.framework/Versions/Current
+/opt/homebrew/bin/python3
+/opt/homebrew/bin/python3-config
+/opt/homebrew/bin/python3.14
+/opt/homebrew/bin/python3.14-config
+/opt/homebrew/bin/python3.15
+/opt/homebrew/bin/python3.15-config
+/usr/local/bin/python3
+/usr/local/bin/python3-config
+/usr/local/bin/python3-intel64
+/usr/local/bin/python3.11
+/usr/local/bin/python3.11-config
+/usr/local/bin/python3.11-intel64
+/usr/local/bin/python3.12
+/usr/local/bin/python3.12-config
+/usr/local/bin/python3.12-intel64
+/usr/local/bin/python3.13
+/usr/local/bin/python3.13-config
+/usr/local/bin/python3.13-intel64
+/usr/local/bin/python3.13t
+/usr/local/bin/python3.13t-config
+/usr/local/bin/python3.13t-intel64
+/usr/local/bin/python3.14
+/usr/local/bin/python3.14-config
+/usr/local/bin/python3.14-intel64
+/usr/local/bin/python3.14t
+/usr/local/bin/python3.14t-config
+/usr/local/bin/python3.14t-intel64
+/usr/local/bin/python3.15
+/usr/local/bin/python3.15-config
+/usr/local/bin/python3.15-intel64
+/usr/local/bin/python3.15t
+/usr/local/bin/python3.15t-config
+/usr/local/bin/python3.15t-intel64
+/usr/local/bin/python3t
+/usr/local/bin/python3t-config
+/usr/local/bin/python3t-intel64
+/Library/Frameworks/Python.framework/Versions/3.11/bin/python3
+(3, 11, 9) 8.6
+/Library/Frameworks/Python.framework/Versions/3.12/bin/python3
+(3, 12, 10) 8.6
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3
+(3, 13, 17) 8.6
+/Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+(3, 14, 11) 9.0
+/Library/Frameworks/Python.framework/Versions/3.15/bin/python3
+(3, 15, 3) 9.0
+/opt/homebrew/bin/python3
+ModuleNotFoundError: Unsupported platform for standard library module '_tkinter'
+/usr/local/bin/python3
+(3, 15, 3) 9.0
+== scaricato dal sito, come con Safari
+f2449ab37670f951e7ae5210062ec40f96c3a8698b73b6cb85704c7e4579c44a  /Users/runner/Downloads/SFW.zip
+total 48
+-rw-r--r--@  1 runner  staff  1997 Dec 23  2026 Avvia.bat
+	com.apple.quarantine	  57 
+-rwxr-xr-x@  1 runner  staff  1533 Dec 23  2026 Avvia.command
+	com.apple.quarantine	  57 
+-rw-r--r--@  1 runner  staff  4260 Dec 23  2026 INIZIA DA QUI.html
+	com.apple.quarantine	  57 
+-rw-r--r--@  1 runner  staff  5200 Dec 23  2026 LEGGIMI.txt
+	com.apple.quarantine	  57 
+drwxr-xr-x@ 32 runner  staff  1024 Dec 23 11:03 programma
+	com.apple.quarantine	  57 
+== doppio clic con il blocco di sicurezza
+1270 open /Users/runner/Downloads/SFW/Avvia.command
+Finder, Terminal, Downloads,
+== senza il Python giusto
+
+Per funzionare il programma ha bisogno di Python, che e' gratuito.
+Si apre il sito: premi il pulsante giallo, apri il file scaricato,
+premi sempre Continua e poi riapri questo file.
+esce con 1
+== Python dal sito, quello del pulsante giallo
+https://www.python.org/ftp/python/3.15.3/python-3.15.3-macos11.pkg
+installer: Upgrading at base path /
+installer: The upgrade was successful.
+/Library/Frameworks/Python.framework/Versions/3.11.via
+/Library/Frameworks/Python.framework/Versions/3.12.via
+/Library/Frameworks/Python.framework/Versions/3.13.via
+/Library/Frameworks/Python.framework/Versions/3.14.via
+/Library/Frameworks/Python.framework/Versions/3.15
+/Library/Frameworks/Python.framework/Versions/3.15.via
+/Library/Frameworks/Python.framework/Versions/Current
+== primo avvio, con il doppio clic
+_LSOpenURLsWithCompletionHandler() failed with error -10673 for the file /Users/runner/Downloads/SFW/Avvia.command.
+finestra aperta dopo 528 secondi
+== secondo avvio
+_LSOpenURLsWithCompletionHandler() failed with error -10673 for the file /Users/runner/Downloads/SFW/Avvia.command.
+dopo 37 secondi
+== il programma, pezzo per pezzo
+mac/tutto.sh: line 40: /Users/runner/.sfw/ambiente/bin/python: No such file or directory
+esce con 127
+== firme
+mac/tutto.sh: line 41: /Users/runner/.sfw/ambiente/bin/python: No such file or directory
+== tutti gli atti
+mac/tutto.sh: line 42: /Users/runner/.sfw/ambiente/bin/python: No such file or directory
+== aggiornamento dalla 1.2.0
+mac/tutto.sh: line 44: /Users/runner/.sfw/ambiente/bin/python: No such file or directory
+total 48
+-rw-r--r--   1 runner  wheel  2005 Dec 22 21:15 Avvia.bat
+-rwxr-xr-x   1 runner  wheel  1468 Dec 22 21:15 Avvia.command
+-rw-r--r--   1 runner  wheel  4218 Dec 23 01:48 INIZIA DA QUI.html
+-rw-r--r--   1 runner  wheel  4258 Dec 23 03:13 LEGGIMI.txt
+drwxr-xr-x  30 runner  wheel   960 Dec 23 11:16 programma
+FINITO
