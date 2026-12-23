@@ -1,13 +1,13 @@
 {
- "versione": "1.2.0",
+ "versione": "1.3.0",
  "data": "23/12/2026",
  "novita": [
-  "Procedure concorsuali: si sceglie il rito e il ruolo viene scritto come in SLpct",
-  "Richieste all'UNEP: ruolo e rito corretti, solo le voci ammesse, segnalati i campi lasciati vuoti",
-  "Pignoramenti: la nota di iscrizione a ruolo viene preparata e usata come atto principale",
-  "Segnalazioni sui minorenni indirizzate alla Procura minorile",
-  "L'ufficio di un altro fascicolo si sceglie per nome"
+  "Il programma ora si chiama SFW",
+  "Firma come in SLpct: con i certificati di Windows o con la libreria PKCS11, tutto o solo alcuni file, un riquadro a scelta nei PDF, firma differita, seconda firma accanto a quella di un collega",
+  "Campi che prima non si potevano scrivere: soci e organi nelle procedure concorsuali, note del giudice, epoca di costruzione, IBAN",
+  "Obbligatori gli stessi campi di SLpct; un codice fiscale che non torna si segnala ma non ferma",
+  "Spedizione diretta dalla PEC con i gestori già pronti e prova di invio"
  ],
- "pacchetto": "https://raw.githubusercontent.com/walterCeravolo/deposito-telematico/main/Deposito_telematico.zip",
- "sha256": "8439437bd5dc708422d6d08ab64615117d97384d519f1e3145711c04e80b14f5"
+ "pacchetto": "https://raw.githubusercontent.com/walterCeravolo/deposito-telematico/main/SFW.zip",
+ "sha256": "f2449ab37670f951e7ae5210062ec40f96c3a8698b73b6cb85704c7e4579c44a"
 }
