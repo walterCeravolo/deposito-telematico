@@ -9,7 +9,7 @@ ora "== Python gia' presenti"; ls -d /Library/Frameworks/Python.framework/Versio
 for p in /Library/Frameworks/Python.framework/Versions/3.1[1-9]/bin/python3 /opt/homebrew/bin/python3 /usr/local/bin/python3; do [ -x "$p" ] && echo "$p" && "$p" -c 'import sys,tkinter;print(sys.version_info[:3],tkinter.TkVersion)' 2>&1 | tail -1; done
 ora "== scaricato dal sito, come con Safari"
 Z="$HOME/Downloads/SFW.zip"; mkdir -p "$HOME/Downloads"; rm -rf "$HOME/Downloads/SFW"*
-curl -fsSL -o "$Z" https://github.com/walterCeravolo/deposito-telematico/raw/main/SFW.zip; shasum -a 256 "$Z"
+cp "$QUI/SFW.zip" "$Z"; shasum -a 256 "$Z"
 open "$Z"; for i in $(seq 30); do [ -d "$HOME/Downloads/SFW" ] && break; sleep 1; done; sleep 2
 [ -d "$HOME/Downloads/SFW" ] || { echo "Utility Compressione non l'ha estratto: uso ditto"; ditto -xk "$Z" "$HOME/Downloads"; }
 S="$HOME/Downloads/SFW"; ls -l@ "$S" | head -20
@@ -25,7 +25,7 @@ ora "== componenti: pronti o da compilare?"
 PB=$(ls /Library/Frameworks/Python.framework/Versions/3.1[1-9]/bin/python3 | head -1); "$PB" -m pip download -q --only-binary :all: -d /tmp/ruote -r "$S/programma/requirements.txt" 2>&1 | tail -8; ls /tmp/ruote | wc -l
 ora "== primo avvio, con il doppio clic"
 t=$(date +%s); open "$S/Avvia.command"
-for i in $(seq 480); do pgrep -f "finestra.py" >/dev/null && break; [ $i = 10 ] && foto a3-prepara; sleep 1; done
+for i in $(seq 480); do pgrep -f "finestra.py" >/dev/null && break; [ $i = 10 ] && foto a3-prepara; [ $i = 150 ] && [ ! -d "$HOME/.sfw" ] && { echo "Terminale non si apre su questa macchina: lo avvio io"; (bash "$S/Avvia.command" </dev/null >/tmp/avvia.log 2>&1 &); }; sleep 1; done
 echo "finestra aperta dopo $(( $(date +%s)-t )) secondi"; sleep 12; foto a4-prima-apertura; tail -5 "$HOME/.sfw/"*.log 2>/dev/null; ls -a "$HOME" | grep -i "sfw\|slpct"
 "$HOME/.sfw/ambiente/bin/pip" list 2>/dev/null
 pkill -f finestra.py; sleep 2; lim 25 osascript -e 'tell application "Terminal" to quit' 2>/dev/null
@@ -40,7 +40,7 @@ sed -i '' "s#@PROG@#$S/programma#g; s#@QUI@#$T#g" *.py
 ora "== firme"; "$PY" -W ignore prova_firma13.py
 ora "== tutti gli atti"; "$PY" -W ignore prova_modulo.py | tail -3
 ora "== aggiornamento dalla 1.2.0"
-mkdir -p /tmp/vecchia && cd /tmp/vecchia && curl -fsSL -o v.zip https://github.com/walterCeravolo/deposito-telematico/raw/ee3f2e9/Deposito_telematico.zip && ditto -xk v.zip . && cd "Deposito telematico/programma" && "$PY" -c "
+lim 60 osacompile -o /tmp/mail.scpt /tmp/mail.applescript && echo "script per Mail: compila"; mkdir -p /tmp/vecchia && cd /tmp/vecchia && curl -fsSL -o v.zip https://github.com/walterCeravolo/deposito-telematico/raw/ee3f2e9/Deposito_telematico.zip && ditto -xk v.zip . && cd "Deposito telematico/programma" && "$PY" -c "
 import nuova_versione as n
 print('prima',n.versione());x=n.cerca();print('trovata',x and x.versione);c=n.installa(x);print('dopo',n.versione(),c)" ; ls -l "/tmp/vecchia/Deposito telematico"
 ora "== doppio clic con il blocco di sicurezza, come dopo Safari"

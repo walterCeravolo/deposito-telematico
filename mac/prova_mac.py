@@ -51,7 +51,20 @@ def dialogo(n,crea,poi=None):
         if t.winfo_exists(): t.destroy()
         return f'finestra {d[0]}x{d[1]} su {d[2]}x{d[3]}' if d[0]<=d[2] and d[1]<=d[3] else False
     prova('si apre: '+n,f)
-foto('01-inizio');print('schermo',w.winfo_screenwidth(),w.winfo_screenheight(),'finestra',w.winfo_width(),w.winfo_height(),'tema',tk.ttk.Style(w).theme_use() if hasattr(tk,'ttk') else '')
+foto('01-inizio')
+def spenti():
+    st=tk.ttk.Style(w);print('mappa TButton',st.map('TButton'),'\nconf',st.configure('TButton'),'\nTMenubutton',st.map('TMenubutton'))
+    t=tk.Toplevel(w);t.title('pulsanti');t.geometry('700x330+80+80')
+    st.configure('A.TButton',foreground='#a0a0a0');st.map('B.TButton',foreground=[('disabled','#a0a0a0')]);st.map('C.TButton',foreground=[('disabled','systemDisabledControlTextColor'),('pressed','white')])
+    for i,(n,k) in enumerate((('normale',{}),('spento dalla nascita',{'state':'disabled'}),('spento dopo',{}),('spento con state()',{}),('stile A',{'style':'A.TButton','state':'disabled'}),('stile B',{'style':'B.TButton','state':'disabled'}),('stile C',{'style':'C.TButton','state':'disabled'}),('Principale',{'style':'Principale.TButton','state':'disabled'}))):
+        b=tk.ttk.Button(t,text=n,**k);b.grid(row=i//3,column=i%3,padx=10,pady=20)
+        if i==2: t.update();b.configure(state='disabled')
+        if i==3: t.update();b.state(['disabled'])
+    foto('01b-pulsanti',t);t.destroy();return True
+import tkinter.ttk
+prova('pulsanti spenti',spenti)
+
+print('schermo',w.winfo_screenwidth(),w.winfo_screenheight(),'finestra',w.winfo_width(),w.winfo_height(),'tema',tk.ttk.Style(w).theme_use() if hasattr(tk,'ttk') else '')
 def riep():
     d=dep.importa_slpct(S,studio.mittente());[setattr(a,'invio',0) for a in d.allegati];d.modificato();w._pronto(d);gira(1);foto('02-riepilogo');w.schede.select(1);foto('03-allegati');return not d.problemi()[0]
 prova('riapre una busta di SLpct',riep)
@@ -121,6 +134,16 @@ def mail():
     try: posta.apri_messaggio(enc,'nessuno@example.invalid','DEPOSITO di prova','m@pec.example.invalid')
     except Exception as e: foto('18-mail');return 'il programma spiega: '+str(e)[:400]
     time.sleep(4);foto('18-mail');return 'messaggio aperto in Mail'
-prova('messaggio in Mail',mail)
+open('/tmp/mail.applescript','w').write(posta.SCRIPT_MAIL)
+def esce():
+    if sys.platform!='darwin': return True
+    w.salvato=False;w.prova=False;msg.clear();messagebox.askyesnocancel=lambda t='',m='',**k:(msg.append(('si?',t,m)),None)[1];w.tk.call('::tk::mac::Quit');w.update();return w.winfo_exists() and str(msg)
+prova('Cmd+Q chiede della bozza',esce)
+def piccolo():
+    w.geometry('1000x643');w._pronto(dep.importa_slpct(S,studio.mittente()));w.schede.select(1);foto('19-schermo-piccolo');return True
+prova('schermo piccolo',piccolo)
+def mail2():
+    print('fuso',nuova_versione.sistema());return mail()
+prova('messaggio in Mail',mail2)
 v('nessuna eccezione nella finestra',not [m for m in msg if m[0]=='ECCEZIONE'],[m for m in msg if m[0]=='ECCEZIONE'])
 w.destroy();print(ok)
