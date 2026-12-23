@@ -53,7 +53,7 @@ def dialogo(n,crea,poi=None):
     prova('si apre: '+n,f)
 foto('01-inizio')
 def spenti():
-    st=tk.ttk.Style(w);print('mappa TButton',st.map('TButton'),'\nconf',st.configure('TButton'),'\nTMenubutton',st.map('TMenubutton'))
+    st=tk.ttk.Style(w);w._pronto(dep.importa_slpct(S,studio.mittente())) if 0 else None;print('mappa TButton',st.map('TButton'),'\nconf',st.configure('TButton'),'\nTMenubutton',st.map('TMenubutton'))
     t=tk.Toplevel(w);t.title('pulsanti');t.geometry('700x330+80+80')
     st.configure('A.TButton',foreground='#a0a0a0');st.map('B.TButton',foreground=[('disabled','#a0a0a0')]);st.map('C.TButton',foreground=[('disabled','systemDisabledControlTextColor'),('pressed','white')])
     for i,(n,k) in enumerate((('normale',{}),('spento dalla nascita',{'state':'disabled'}),('spento dopo',{}),('spento con state()',{}),('stile A',{'style':'A.TButton','state':'disabled'}),('stile B',{'style':'B.TButton','state':'disabled'}),('stile C',{'style':'C.TButton','state':'disabled'}),('Principale',{'style':'Principale.TButton','state':'disabled'}))):

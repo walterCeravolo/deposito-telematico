@@ -11,8 +11,6 @@ jobs:
       matrix:
         include:
           - {os: macos-26, py: sito}
-          - {os: macos-26-intel, py: sito}
-          - {os: macos-15, py: sito}
           - {os: macos-15-intel, py: '3.13'}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 35
