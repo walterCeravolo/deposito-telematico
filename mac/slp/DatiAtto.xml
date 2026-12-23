@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ricorso xmlns="http://schemi.processotelematico.giustizia.it/sicid/introduttivi/v7" xmlns:all="http://schemi.processotelematico.giustizia.it/tipi/allegati/v2" xmlns:at="http://schemi.processotelematico.giustizia.it/tipi/anagrafiche/v4" xmlns:pt="http://schemi.processotelematico.giustizia.it/tipi/atti/v7">
+  <pt:destinazione ufficio="0780450095" ruolo="Lavoro" />
+  <pt:Oggetto>220050</pt:Oggetto>
+  <pt:ValoreCausa>3200.00</pt:ValoreCausa>
+  <pt:IndiceBusta>
+    <all:AttoPrincipale id="part7cedf146-1159-482a-990b-d0e7443f8e1e" />
+    <all:ProcuraLiti id="partab5cb360-fb9d-4d47-8602-0683cb75d810" />
+    <all:AllegatoSemplice id="part85a7ef5e-94cf-4e23-8dd5-f28fe3e59d60" />
+    <all:AllegatoSemplice id="part378e3758-8a90-4116-ab45-082128646534" />
+    <all:AllegatoSemplice id="part50f5d0e5-2cb8-4f81-9965-98eb5f7f043c" />
+  </pt:IndiceBusta>
+  <pt:AnagraficaProcedimento>
+    <pt:Partecipanti>
+      <pt:Parte naturaGiuridica="PFI" ID="1">
+        <at:denominazione>PROVA</at:denominazione>
+        <at:nome>LUIGI</at:nome>
+        <at:codiceFiscale>PRVLGU85B10H501S</at:codiceFiscale>
+        <at:indirizzo>
+          <at:via />
+          <at:cap />
+          <at:localita />
+          <at:provincia />
+          <at:stato />
+        </at:indirizzo>
+      </pt:Parte>
+      <pt:ControParte naturaGiuridica="SOC" ID="2">
+        <at:denominazione>DITTA INVENTATA SRL</at:denominazione>
+        <at:codiceFiscale>00000000018</at:codiceFiscale>
+        <at:indirizzo>
+          <at:via />
+          <at:cap />
+          <at:localita />
+          <at:provincia />
+          <at:stato />
+        </at:indirizzo>
+      </pt:ControParte>
+    </pt:Partecipanti>
+    <pt:Soggetti>
+      <pt:Avvocato>
+        <at:cognome>ROSSI</at:cognome>
+        <at:nome>MARIO</at:nome>
+        <at:codiceFiscale>RSSMRA80A01H501U</at:codiceFiscale>
+        <at:domicilio>
+          <at:via>Via Garibaldi</at:via>
+          <at:civico>10</at:civico>
+          <at:cap>87100</at:cap>
+          <at:localita>Cosenza</at:localita>
+          <at:provincia>CS</at:provincia>
+          <at:stato>ITALIA</at:stato>
+        </at:domicilio>
+        <at:parteRappresentata ref="1" />
+      </pt:Avvocato>
+    </pt:Soggetti>
+  </pt:AnagraficaProcedimento>
+</Ricorso>

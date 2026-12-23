@@ -1,0 +1,31 @@
+name: Prova su Mac
+on:
+  push:
+    branches: [prova-mac]
+permissions:
+  contents: write
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, macos-26-intel, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prova
+        shell: bash
+        run: bash mac/tutto.sh "$RUNNER_TEMP/esiti" 2>&1 | tee "$RUNNER_TEMP/registro.txt"
+      - name: Consegna gli esiti
+        if: always()
+        shell: bash
+        env:
+          GH: ${{ github.token }}
+          RAMO: esiti-${{ matrix.os }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/esiti"; cp "$RUNNER_TEMP/registro.txt" "$RUNNER_TEMP/esiti/" || true
+          cd "$RUNNER_TEMP/esiti"; rm -rf .git; git init -q -b "$RAMO"
+          git config user.name prova; git config user.email prova@example.invalid
+          git add -A; git commit -qm "Esiti"
+          git push -qf "https://x-access-token:$GH@github.com/${{ github.repository }}" "$RAMO"
