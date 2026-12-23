@@ -1,11 +1,13 @@
 {
- "versione": "1.1.1",
+ "versione": "1.2.0",
  "data": "23/12/2026",
  "novita": [
-  "Guida riscritta per avvocati: spiega solo come funziona il programma",
-  "Tipi di atto: prima quelli del registro scelto, con nomi più chiari",
-  "Aggiunta la relazione periodica ex art. 33 l. fall. del vecchio schema"
+  "Procedure concorsuali: si sceglie il rito e il ruolo viene scritto come in SLpct",
+  "Richieste all'UNEP: ruolo e rito corretti, solo le voci ammesse, segnalati i campi lasciati vuoti",
+  "Pignoramenti: la nota di iscrizione a ruolo viene preparata e usata come atto principale",
+  "Segnalazioni sui minorenni indirizzate alla Procura minorile",
+  "L'ufficio di un altro fascicolo si sceglie per nome"
  ],
  "pacchetto": "https://raw.githubusercontent.com/walterCeravolo/deposito-telematico/main/Deposito_telematico.zip",
- "sha256": "cb187528d125a1e30bbce26bd000e13956cb8ececc9c3f5b5950ab9bcdd4bbd0"
+ "sha256": "8439437bd5dc708422d6d08ab64615117d97384d519f1e3145711c04e80b14f5"
 }
