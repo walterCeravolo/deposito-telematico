@@ -1,13 +1,12 @@
 {
- "versione": "1.3.0",
+ "versione": "1.3.1",
  "data": "23/12/2026",
  "novita": [
-  "Il programma ora si chiama SFW",
-  "Firma come in SLpct: con i certificati di Windows o con la libreria PKCS11, tutto o solo alcuni file, un riquadro a scelta nei PDF, firma differita, seconda firma accanto a quella di un collega",
-  "Campi che prima non si potevano scrivere: soci e organi nelle procedure concorsuali, note del giudice, epoca di costruzione, IBAN",
-  "Obbligatori gli stessi campi di SLpct; un codice fiscale che non torna si segnala ma non ferma",
-  "Spedizione diretta dalla PEC con i gestori già pronti e prova di invio"
+  "Provato su Mac veri, con chip Apple e Intel",
+  "Mac: pulsanti e scritte più chiari, Cmd+Q chiede di salvare la bozza, permesso per Mail spiegato",
+  "Schermi piccoli: l'elenco degli allegati resta visibile",
+  "Guida al primo avvio su Mac corretta"
  ],
  "pacchetto": "https://raw.githubusercontent.com/walterCeravolo/deposito-telematico/main/SFW.zip",
- "sha256": "f2449ab37670f951e7ae5210062ec40f96c3a8698b73b6cb85704c7e4579c44a"
+ "sha256": "38388b45ae2c6d214ff27033e3ca31f234a8ed13053e02b77000efaef25e533b"
 }
