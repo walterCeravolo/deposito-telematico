@@ -1,0 +1,242 @@
+[11:36:09] == il Mac
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+arm64
+assessments enabled
+[11:36:10] == Python gia' presenti
+/Library/Frameworks/Python.framework/Versions/3.11
+/Library/Frameworks/Python.framework/Versions/3.12
+/Library/Frameworks/Python.framework/Versions/3.13
+/Library/Frameworks/Python.framework/Versions/3.14
+/Library/Frameworks/Python.framework/Versions/3.15
+/Library/Frameworks/Python.framework/Versions/Current
+/opt/homebrew/bin/python3
+/opt/homebrew/bin/python3-config
+/opt/homebrew/bin/python3.14
+/opt/homebrew/bin/python3.14-config
+/opt/homebrew/bin/python3.15
+/opt/homebrew/bin/python3.15-config
+/usr/local/bin/python3
+/usr/local/bin/python3-config
+/usr/local/bin/python3-intel64
+/usr/local/bin/python3.11
+/usr/local/bin/python3.11-config
+/usr/local/bin/python3.11-intel64
+/usr/local/bin/python3.12
+/usr/local/bin/python3.12-config
+/usr/local/bin/python3.12-intel64
+/usr/local/bin/python3.13
+/usr/local/bin/python3.13-config
+/usr/local/bin/python3.13-intel64
+/usr/local/bin/python3.13t
+/usr/local/bin/python3.13t-config
+/usr/local/bin/python3.13t-intel64
+/usr/local/bin/python3.14
+/usr/local/bin/python3.14-config
+/usr/local/bin/python3.14-intel64
+/usr/local/bin/python3.14t
+/usr/local/bin/python3.14t-config
+/usr/local/bin/python3.14t-intel64
+/usr/local/bin/python3.15
+/usr/local/bin/python3.15-config
+/usr/local/bin/python3.15-intel64
+/usr/local/bin/python3.15t
+/usr/local/bin/python3.15t-config
+/usr/local/bin/python3.15t-intel64
+/usr/local/bin/python3t
+/usr/local/bin/python3t-config
+/usr/local/bin/python3t-intel64
+/Library/Frameworks/Python.framework/Versions/3.11/bin/python3
+(3, 11, 9) 8.6
+/Library/Frameworks/Python.framework/Versions/3.12/bin/python3
+(3, 12, 10) 8.6
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3
+(3, 13, 17) 8.6
+/Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+(3, 14, 11) 9.0
+/Library/Frameworks/Python.framework/Versions/3.15/bin/python3
+(3, 15, 3) 9.0
+/opt/homebrew/bin/python3
+ModuleNotFoundError: Unsupported platform for standard library module '_tkinter'
+/usr/local/bin/python3
+(3, 15, 3) 9.0
+[11:36:12] == scaricato dal sito, come con Safari
+f2449ab37670f951e7ae5210062ec40f96c3a8698b73b6cb85704c7e4579c44a  /Users/runner/Downloads/SFW.zip
+total 48
+-rw-r--r--   1 runner  staff  1997 Dec 23 11:17 Avvia.bat
+-rwxr-xr-x   1 runner  staff  1533 Dec 23 11:17 Avvia.command
+-rw-r--r--   1 runner  staff  4260 Dec 23 11:17 INIZIA DA QUI.html
+-rw-r--r--   1 runner  staff  5200 Dec 23 11:31 LEGGIMI.txt
+drwxr-xr-x  32 runner  staff  1024 Dec 23 11:36 programma
+[11:36:17] == senza il Python giusto
+
+Per funzionare il programma ha bisogno di Python, che e' gratuito.
+Si apre il sito: premi il pulsante giallo, apri il file scaricato,
+premi sempre Continua e poi riapri questo file.
+esce con 1
+[11:36:27] == Python dal sito, quello del pulsante giallo
+https://www.python.org/ftp/python/3.15.3/python-3.15.3-macos11.pkg
+installer: Upgrading at base path /
+installer: The upgrade was successful.
+/Library/Frameworks/Python.framework/Versions/3.11.via
+/Library/Frameworks/Python.framework/Versions/3.12.via
+/Library/Frameworks/Python.framework/Versions/3.13.via
+/Library/Frameworks/Python.framework/Versions/3.14.via
+/Library/Frameworks/Python.framework/Versions/3.15
+/Library/Frameworks/Python.framework/Versions/3.15.via
+/Library/Frameworks/Python.framework/Versions/Current
+[11:37:10] == componenti: pronti o da compilare?
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: /Library/Frameworks/Python.framework/Versions/3.15/bin/python3 -m pip install --upgrade pip
+      54
+[11:37:14] == primo avvio, con il doppio clic
+finestra aperta dopo 18 secondi
+.sfw
+Package               Version
+--------------------- ----------
+aiohappyeyeballs      2.7.1
+aiohttp               3.14.5
+aiosignal             1.4.0
+annotated-types       0.8.0
+anyio                 4.16.0
+asn1crypto            1.5.1
+attrs                 26.1.0
+certifi               2026.11.20
+cffi                  2.1.1
+charset-normalizer    3.5.3
+cryptography          51.0.1
+distro                1.9.0
+elementpath           5.1.4
+frozenlist            1.8.0
+google-auth           2.63.7
+google-genai          3.12.0
+h11                   0.16.0
+httpcore2             2.18.1
+httpx2                2.18.1
+idna                  3.22
+jaraco.classes        3.4.0
+jaraco.context        6.1.2
+jaraco.functools      4.6.0
+keyring               25.7.0
+lxml                  6.2.1
+more-itertools        11.2.1
+multidict             7.3.0
+oscrypto              1.3.0
+pillow                13.0.0
+pip                   26.3
+propcache             0.5.4
+pyasn1                0.6.5
+pyasn1_modules        0.4.2
+pycparser             3.12
+pydantic              2.14.4
+pydantic_core         2.50.5
+pyHanko               0.38.2
+pyhanko-certvalidator 0.33.1
+pypdf                 7.4.2
+pypdfium2             5.16.0
+python-docx           1.2.0
+python-pkcs11         0.10.1
+reportlab             5.2.0
+requests              2.34.2
+sniffio               1.3.1
+tenacity              9.1.4
+truststore            0.10.5
+typing_extensions     4.16.0
+typing-inspection     0.4.5
+tzlocal               5.4.5
+uritools              7.0.3
+urllib3               2.8.1
+websockets            17.4
+xmlschema             4.3.2
+yarl                  1.25.1
+[11:38:12] == secondo avvio
+dopo 1 secondi
+[11:38:23] == il programma, pezzo per pezzo
+('26.7.3', ('', '', ''), 'arm64') arm64 3.15.3 (v3.15.3:3c3c05ec04b, Dec  8 2026, 09:25:35) [Clang 21.0.0 (clang-2100.1.1.101)] Tk 9.0.5 1.3.0 Darwin 25.6.0 arm64 /Users/runner/.sfw
+OK  librerie della chiavetta cercate nei posti del Mac []
+OK  token: certificati visti senza PIN ['ROSSI MARIO, RSSMRA80A01H501U, scade il 22/11/2028, RSA']
+OK  Portachiavi: ricorda, legge, dimentica 
+OK  Controlla il computer 
+   OK: Darwin 25.6.0 arm64, Python 3.15.3, programma 1.3.0
+   OK: 1781 uffici da /Users/runner/Downloads/SFW/programma/dati/uffici.xml
+   OK: 373 tipi di atto da /Users/runner/Downloads/SFW/programma/dati/Schemi/Schema20260909
+   MANCA: certificato di Tribunale Ordinario - Cosenza: Non riesco a scaricare il certificato dell'ufficio 0780450095: <urlopen error timed out>
+   NOTA: libreria PKCS#11 non trovata: installa il software della chiavetta, oppure firma con un altro programma
+   NOTA: chiave di lettura non inserita: si può compilare a mano
+schermo 1024 768 finestra 1000 643 tema aqua
+OK  riapre una busta di SLpct 
+OK  si apre: 04-scheda-parte finestra 725x515 su 1024x768
+OK  si apre: 05-impostazioni-firma finestra 874x418 su 1024x768
+OK  si apre: 06-impostazioni-posta finestra 874x418 su 1024x768
+OK  si apre: 07-area-firma finestra 579x582 su 1024x768
+OK  si apre: 08-remota finestra 682x250 su 1024x768
+OK  si apre: 09-professionisti finestra 1024x407 su 1024x768
+OK  PIN sbagliato: avviso e niente firma [('showerror', 'Non riuscito', 'PIN errato. Attenzione: dopo pochi tentativi sbagliati il dispositivo si blocca.')]
+OK  firma con la chiavetta simulata, .p7m [('ricorso prova.pdf', ['ROSSI MARIO']), ('DatiAtto.xml', ['ROSSI MARIO']), ('procura.pdf', ['ROSSI MARIO'])]
+OK  firma dentro il PDF [('ricorso prova.pdf', 1), ('DatiAtto.xml', 1), ('procura.pdf', 1)]
+NO  crea la busta con il certificato vero del portale 
+messaggi [('showerror', 'Non riuscito', "Non riesco a scaricare il certificato dell'ufficio 0780450095: <urlopen error timed out>")]
+OK  crea la busta con il certificato di prova /Users/runner/Documents/prova sfw/busta/Atto.enc
+OK  firma differita 
+OK  rotella del mouse 
+guida: finestre [<guida.Guida object .!guida>]
+OK  guida animata 5.0 s
+OK  deposito di prova 
+OK  zoom 140% 
+OK  messaggio in Mail il programma spiega: Command '['osascript', '-', 'nessuno@example.invalid', 'DEPOSITO di prova', '/Users/runner/Documents/prova sfw/Atto.enc', 'm@pec.example.invalid']' timed out after 60 seconds
+OK  nessuna eccezione nella finestra []
+[22, 1]
+esce con 0
+[11:42:01] == firme
+OK  la collega si vede 
+OK  necessari: atto, dati, procura 
+OK  tutto: anche quelli della collega 
+OK  niente da firmare 
+OK  nomi come SLpct 
+OK  due firme affiancate nel p7m 
+OK  due firme nel PDF 
+OK  nessuna firma invisibile 
+OK  tipo dei PDF come SLpct 
+OK  rinuncia: tornano facoltativi 
+OK  riquadro dove l'ho messo 
+OK  altro documento: chiede 
+OK  alterato: chiede 
+OK  scaduto: chiede 
+OK  certificato CNS: chiede 
+OK  PAdES invisibile: chiede 
+OK  con Sì si prosegue 
+OK  forzato: la busta si crea 
+OK  firmato solo dalla collega: manca il mittente 
+OK  busta rifiutata 
+Mancano le firme su: ricorso prova.pdf.p7m, DatiAtto.xml, procura.pdf
+OK  poi firmo io: due firme 
+OK  busta con due firme 
+OK  rifirmare non raddoppia 
+OK  riaperto bloccato 
+OK  ZIP con i nomi giusti 
+OK  ZIP incompleto: resta bloccato 
+OK  ZIP completo: sbloccato 
+OK  busta 
+OK  file cambiato: avvisa e sblocca 
+OK  attributi identici a SLpct 
+OK  p7m in Base64 convertito 
+OK  richiesta di pagamento riconosciuta 
+OK  prova di invio: solo a se stessi e senza busta 
+[33, 0]
+[11:42:04] == tutti gli atti
+377 Counter({'ok': 377, 'senza indice': 1})
+[11:42:15] == aggiornamento dalla 1.2.0
+prima 1.2.0
+trovata 1.3.0
+dopo 1.3.0 /private/tmp/vecchia/Deposito telematico
+total 48
+-rw-r--r--   1 runner  wheel  1997 Dec 23 11:42 Avvia.bat
+-rwxr-xr-x   1 runner  wheel  1533 Dec 23 11:42 Avvia.command
+-rw-r--r--   1 runner  wheel  4260 Dec 23 11:42 INIZIA DA QUI.html
+-rw-r--r--   1 runner  wheel  5200 Dec 23 11:42 LEGGIMI.txt
+drwxr-xr-x  33 runner  wheel  1056 Dec 23 11:42 programma
+[11:42:16] == doppio clic con il blocco di sicurezza, come dopo Safari
+[11:42:42] FINITO
+mac/tutto.sh: line 4: 10333 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV' "$@"
